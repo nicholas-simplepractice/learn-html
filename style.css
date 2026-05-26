@@ -1,0 +1,25 @@
+body {
+    margin: 1rem;
+    padding: 1rem;
+    font-size: 1rem;
+    font-family: system-ui, ui-sans-serif;
+    font-kerning: normal;
+    font-optical-sizing: auto;
+}
+
+/* .form-group, legend {
+    margin: 1rem;
+    font-size: 1.2rem;
+}
+
+input {
+    border-radius: 0.4rem;
+    margin-top: 0.5rem;
+    padding: 0.5rem;
+}
+
+fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+} */
